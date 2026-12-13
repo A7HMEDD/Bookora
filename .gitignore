@@ -1,0 +1,4 @@
+/app/config.php
+/backups/
+*.log
+.DS_Store
